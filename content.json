@@ -1,0 +1,679 @@
+{
+  "settings": {
+    "businessName": {
+      "en": "Golden Bar & Restaurant",
+      "tr": "Altın Bar & Restoran",
+      "ru": "Золотой Бар и Ресторан",
+      "de": "Goldene Bar & Restaurant"
+    },
+    "currentLanguage": "en",
+    "logo": "/uploads/logo.png",
+    "colors": {
+      "primary": "#FFD700",
+      "secondary": "#333333",
+      "background": "#FFFFFF"
+    }
+  },
+  "navbar": {
+    "links": {
+      "en": [
+        { "label": "Home", "href": "/" },
+        { "label": "What's On?", "href": "/whats-on" },
+        { "label": "Menu", "href": "/menu" },
+        { "label": "Contact", "href": "/contact" }
+      ],
+      "tr": [
+        { "label": "Ana Sayfa", "href": "/" },
+        { "label": "Etkinlikler", "href": "/whats-on" },
+        { "label": "Menü", "href": "/menu" },
+        { "label": "İletişim", "href": "/contact" }
+      ],
+      "ru": [
+        { "label": "Главная", "href": "/" },
+        { "label": "События", "href": "/whats-on" },
+        { "label": "Меню", "href": "/menu" },
+        { "label": "Контакты", "href": "/contact" }
+      ],
+      "de": [
+        { "label": "Startseite", "href": "/" },
+        { "label": "Veranstaltungen", "href": "/whats-on" },
+        { "label": "Speisekarte", "href": "/menu" },
+        { "label": "Kontakt", "href": "/contact" }
+      ]
+    }
+  },
+  "homepage": {
+    "hero": {
+      "title": {
+        "en": "Welcome to Golden Bar & Restaurant",
+        "tr": "Altın Bar & Restorana Hoş Geldiniz",
+        "ru": "Добро пожаловать в Золотой Бар и Ресторан",
+        "de": "Willkommen in der Goldenen Bar & Restaurant"
+      },
+      "subtitle": {
+        "en": "Experience the finest dining and entertainment in town",
+        "tr": "Şehrin en iyi yemek ve eğlence deneyimini yaşayın",
+        "ru": "Испытайте лучший ужин и развлечения в городе",
+        "de": "Erleben Sie das beste Essen und Unterhaltung der Stadt"
+      },
+      "ctaText": {
+        "en": "View Menu",
+        "tr": "Menüyü Görüntüle",
+        "ru": "Посмотреть меню",
+        "de": "Menü ansehen"
+      },
+      "ctaLink": "/menu",
+      "secondaryCtaText": {
+        "en": "Book a Table",
+        "tr": "Masa Rezervasyonu",
+        "ru": "Забронировать столик",
+        "de": "Tisch reservieren"
+      },
+      "secondaryCtaLink": "/contact",
+      "backgroundImage": "/uploads/hero-bg.jpg"
+    },
+    "about": {
+      "title": {
+        "en": "About Us",
+        "tr": "Hakkımızda",
+        "ru": "О нас",
+        "de": "Über uns"
+      },
+      "description": {
+        "en": "Welcome to our establishment, where exceptional food meets unforgettable atmosphere. For over 10 years, we've been serving our community with passion, creativity, and dedication. Our talented chefs craft each dish with the finest ingredients, while our friendly staff ensures every visit is memorable.",
+        "tr": "Olağanüstü yemeğin unutulmaz atmosferle buluştuğu işletmemize hoş geldiniz. 10 yılı aşkın süredir, tutkuyla, yaratıcılıkla ve özveriyle topluluğumuza hizmet ediyoruz. Yetenekli şeflerimiz her yemeği en kaliteli malzemelerle hazırlarken, güler yüzlü personelimiz her ziyaretinizin unutulmaz olmasını sağlar.",
+        "ru": "Добро пожаловать в наше заведение, где исключительная еда встречается с незабываемой атмосферой. Более 10 лет мы обслуживаем наше сообщество со страстью, творчеством и преданностью. Наши талантливые повара готовят каждое блюдо из лучших ингредиентов, а наш дружелюбный персонал делает каждый визит незабываемым.",
+        "de": "Willkommen in unserem Haus, wo außergewöhnliches Essen auf unvergessliche Atmosphäre trifft. Seit über 10 Jahren bedienen wir unsere Gemeinde mit Leidenschaft, Kreativität und Hingabe. Unsere talentierten Köche kreieren jedes Gericht mit den besten Zutaten, während unser freundliches Personal jeden Besuch unvergesslich macht."
+      },
+      "image": "/uploads/about-image.jpg"
+    },
+    "features": [
+      {
+        "icon": "UtensilsCrossed",
+        "title": {
+          "en": "Exceptional Cuisine",
+          "tr": "Olağanüstü Mutfak",
+          "ru": "Исключительная кухня",
+          "de": "Außergewöhnliche Küche"
+        },
+        "description": {
+          "en": "Fresh ingredients, expert preparation, unforgettable flavors",
+          "tr": "Taze malzemeler, uzman hazırlık, unutulmaz lezzetler",
+          "ru": "Свежие ингредиенты, экспертная подготовка, незабываемые вкусы",
+          "de": "Frische Zutaten, fachkundige Zubereitung, unvergessliche Aromen"
+        }
+      },
+      {
+        "icon": "Music",
+        "title": {
+          "en": "Live Entertainment",
+          "tr": "Canlı Eğlence",
+          "ru": "Живая музыка",
+          "de": "Live-Unterhaltung"
+        },
+        "description": {
+          "en": "Enjoy live music performances every weekend",
+          "tr": "Her hafta sonu canlı müzik performanslarının keyfini çıkarın",
+          "ru": "Наслаждайтесь живой музыкой каждые выходные",
+          "de": "Genießen Sie Live-Musik-Auftritte jedes Wochenende"
+        }
+      },
+      {
+        "icon": "Wine",
+        "title": {
+          "en": "Premium Drinks",
+          "tr": "Premium İçecekler",
+          "ru": "Премиум напитки",
+          "de": "Premium-Getränke"
+        },
+        "description": {
+          "en": "Curated selection of wines, cocktails, and spirits",
+          "tr": "Özenle seçilmiş şaraplar, kokteyller ve içkiler",
+          "ru": "Тщательно подобранная коллекция вин, коктейлей и спиртных напитков",
+          "de": "Ausgewählte Auswahl an Weinen, Cocktails und Spirituosen"
+        }
+      },
+      {
+        "icon": "Clock",
+        "title": {
+          "en": "Happy Hour",
+          "tr": "Happy Hour",
+          "ru": "Счастливые часы",
+          "de": "Happy Hour"
+        },
+        "description": {
+          "en": "Daily happy hour with special discounts on drinks",
+          "tr": "İçeceklerde özel indirimlerle günlük happy hour",
+          "ru": "Ежедневный счастливый час со специальными скидками на напитки",
+          "de": "Tägliche Happy Hour mit Sonderrabatten auf Getränke"
+        }
+      }
+    ],
+    "gallery": [
+      { "image": "/uploads/gallery-1.jpg", "alt": "Restaurant interior" },
+      { "image": "/uploads/gallery-2.jpg", "alt": "Signature dish" },
+      { "image": "/uploads/gallery-3.jpg", "alt": "Bar area" },
+      { "image": "/uploads/gallery-4.jpg", "alt": "Outdoor seating" }
+    ]
+  },
+  "whatsOn": {
+    "pageTitle": {
+      "en": "What's On?",
+      "tr": "Etkinlikler",
+      "ru": "Что происходит?",
+      "de": "Was ist los?"
+    },
+    "pageSubtitle": {
+      "en": "Check out our upcoming events and special offers",
+      "tr": "Yaklaşan etkinliklerimize ve özel tekliflerimize göz atın",
+      "ru": "Ознакомьтесь с нашими предстоящими событиями и специальными предложениями",
+      "de": "Schauen Sie sich unsere kommenden Veranstaltungen und Sonderangebote an"
+    },
+    "events": [
+      {
+        "id": 1,
+        "title": {
+          "en": "Happy Hour",
+          "tr": "Happy Hour",
+          "ru": "Счастливые часы",
+          "de": "Happy Hour"
+        },
+        "description": {
+          "en": "Join us every weekday from 5 PM to 7 PM for our amazing happy hour! Enjoy 30% off all drinks and selected appetizers. It's the perfect time to unwind after work with friends and colleagues.",
+          "tr": "Her hafta içi 17:00-19:00 arası harika happy hour'umuza katılın! Tüm içeceklerde ve seçili mezelererde %30 indirim. İş sonrası arkadaşlarınız ve iş arkadaşlarınızla rahatlama zamanı.",
+          "ru": "Присоединяйтесь к нам каждый будний день с 17:00 до 19:00 на наш потрясающий счастливый час! Скидка 30% на все напитки и избранные закуски. Идеальное время, чтобы расслабиться после работы с друзьями и коллегами.",
+          "de": "Besuchen Sie uns jeden Wochentag von 17:00 bis 19:00 Uhr für unsere fantastische Happy Hour! Genießen Sie 30% Rabatt auf alle Getränke und ausgewählte Vorspeisen. Die perfekte Zeit, um nach der Arbeit mit Freunden und Kollegen zu entspannen."
+        },
+        "time": {
+          "en": "Monday - Friday, 5:00 PM - 7:00 PM",
+          "tr": "Pazartesi - Cuma, 17:00 - 19:00",
+          "ru": "Понедельник - Пятница, 17:00 - 19:00",
+          "de": "Montag - Freitag, 17:00 - 19:00"
+        },
+        "image": "/uploads/happy-hour.jpg",
+        "recurring": true
+      },
+      {
+        "id": 2,
+        "title": {
+          "en": "Live Music Nights",
+          "tr": "Canlı Müzik Geceleri",
+          "ru": "Вечера живой музыки",
+          "de": "Live-Musik-Abende"
+        },
+        "description": {
+          "en": "Experience the magic of live music every Friday and Saturday night! Local talented artists perform jazz, blues, and contemporary hits. Reserve your table early as seats fill up fast!",
+          "tr": "Her Cuma ve Cumartesi gecesi canlı müziğin büyüsünü yaşayın! Yerel yetenekli sanatçılar caz, blues ve çağdaş hit'leri çalıyor. Yerler hızla dolduğu için masanızı erken rezerve edin!",
+          "ru": "Испытайте магию живой музыки каждую пятницу и субботу! Местные талантливые артисты исполняют джаз, блюз и современные хиты. Бронируйте столик заранее, так как места быстро заполняются!",
+          "de": "Erleben Sie die Magie der Live-Musik jeden Freitag und Samstag! Lokale talentierte Künstler spielen Jazz, Blues und zeitgenössische Hits. Reservieren Sie Ihren Tisch früh, da die Plätze schnell voll werden!"
+        },
+        "time": {
+          "en": "Friday & Saturday, 8:00 PM - 11:00 PM",
+          "tr": "Cuma & Cumartesi, 20:00 - 23:00",
+          "ru": "Пятница и Суббота, 20:00 - 23:00",
+          "de": "Freitag & Samstag, 20:00 - 23:00"
+        },
+        "image": "/uploads/live-music.jpg",
+        "recurring": true
+      },
+      {
+        "id": 3,
+        "title": {
+          "en": "Sunday Brunch",
+          "tr": "Pazar Brunch",
+          "ru": "Воскресный бранч",
+          "de": "Sonntags-Brunch"
+        },
+        "description": {
+          "en": "Start your Sunday right with our delicious brunch menu! Featuring bottomless mimosas, fresh pastries, eggs Benedict, pancakes, and much more. Family-friendly atmosphere with special kids menu available.",
+          "tr": "Pazarınıza lezzetli brunch menümüzle başlayın! Sınırsız mimosa, taze hamur işleri, eggs Benedict, pancake ve çok daha fazlası. Özel çocuk menüsü ile aile dostu atmosfer.",
+          "ru": "Начните воскресенье правильно с нашим вкусным меню бранча! Включает безлимитные мимозы, свежую выпечку, яйца Бенедикт, блины и многое другое. Семейная атмосфера с детским меню.",
+          "de": "Starten Sie Ihren Sonntag richtig mit unserem köstlichen Brunch-Menü! Mit unbegrenzten Mimosas, frischem Gebäck, Eiern Benedict, Pfannkuchen und vielem mehr. Familienfreundliche Atmosphäre mit speziellem Kindermenü."
+        },
+        "time": {
+          "en": "Sunday, 10:00 AM - 3:00 PM",
+          "tr": "Pazar, 10:00 - 15:00",
+          "ru": "Воскресенье, 10:00 - 15:00",
+          "de": "Sonntag, 10:00 - 15:00"
+        },
+        "image": "/uploads/brunch.jpg",
+        "recurring": true
+      }
+    ],
+    "location": {
+      "title": {
+        "en": "Find Us",
+        "tr": "Bizi Bulun",
+        "ru": "Найдите нас",
+        "de": "Finden Sie uns"
+      },
+      "address": {
+        "en": "123 Main Street, Downtown, City, Country",
+        "tr": "Ana Cadde 123, Şehir Merkezi, Şehir, Ülke",
+        "ru": "Главная улица 123, Центр города, Город, Страна",
+        "de": "Hauptstraße 123, Innenstadt, Stadt, Land"
+      },
+      "googleMapsEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9476519598093!2d-73.99185368459395!3d40.74117197932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1234567890"
+    }
+  },
+  "menu": {
+    "pageTitle": {
+      "en": "Our Menu",
+      "tr": "Menümüz",
+      "ru": "Наше меню",
+      "de": "Unsere Speisekarte"
+    },
+    "pageSubtitle": {
+      "en": "Discover our delicious selection of food and drinks",
+      "tr": "Lezzetli yiyecek ve içecek seçimimizi keşfedin",
+      "ru": "Откройте для себя наш вкусный выбор еды и напитков",
+      "de": "Entdecken Sie unsere köstliche Auswahl an Speisen und Getränken"
+    },
+    "categories": [
+      {
+        "id": "food",
+        "name": {
+          "en": "Food",
+          "tr": "Yemekler",
+          "ru": "Еда",
+          "de": "Essen"
+        },
+        "items": [
+          {
+            "id": 1,
+            "name": {
+              "en": "Classic Burger",
+              "tr": "Klasik Burger",
+              "ru": "Классический бургер",
+              "de": "Klassischer Burger"
+            },
+            "description": {
+              "en": "Juicy beef patty with lettuce, tomato, onion, and special sauce",
+              "tr": "Marul, domates, soğan ve özel sos ile sulu dana burger",
+              "ru": "Сочная говяжья котлета с салатом, помидором, луком и специальным соусом",
+              "de": "Saftiges Rindfleisch-Patty mit Salat, Tomate, Zwiebel und Spezialsoße"
+            },
+            "price": 15.99,
+            "image": "/uploads/burger.jpg"
+          },
+          {
+            "id": 2,
+            "name": {
+              "en": "Grilled Salmon",
+              "tr": "Izgara Somon",
+              "ru": "Лосось на гриле",
+              "de": "Gegrillter Lachs"
+            },
+            "description": {
+              "en": "Fresh Atlantic salmon with seasonal vegetables and lemon butter",
+              "tr": "Mevsim sebzeleri ve limonlu tereyağı ile taze Atlantik somonu",
+              "ru": "Свежий атлантический лосось с сезонными овощами и лимонным маслом",
+              "de": "Frischer Atlantischer Lachs mit Saisongemüse und Zitronenbutter"
+            },
+            "price": 24.99,
+            "image": "/uploads/salmon.jpg"
+          },
+          {
+            "id": 3,
+            "name": {
+              "en": "Caesar Salad",
+              "tr": "Sezar Salata",
+              "ru": "Салат Цезарь",
+              "de": "Caesar-Salat"
+            },
+            "description": {
+              "en": "Crispy romaine lettuce with parmesan, croutons, and Caesar dressing",
+              "tr": "Parmesan, kruton ve Sezar sosu ile çıtır marul",
+              "ru": "Хрустящий салат ромэн с пармезаном, гренками и соусом Цезарь",
+              "de": "Knackiger Römersalat mit Parmesan, Croutons und Caesar-Dressing"
+            },
+            "price": 12.99,
+            "image": "/uploads/caesar-salad.jpg"
+          },
+          {
+            "id": 4,
+            "name": {
+              "en": "Ribeye Steak",
+              "tr": "Antrikot",
+              "ru": "Рибай стейк",
+              "de": "Ribeye-Steak"
+            },
+            "description": {
+              "en": "Premium 12oz ribeye with mashed potatoes and grilled asparagus",
+              "tr": "Patates püresi ve ızgara kuşkonmaz ile premium 340g antrikot",
+              "ru": "Премиум рибай 340г с картофельным пюре и жареной спаржей",
+              "de": "Premium 340g Ribeye mit Kartoffelpüree und gegrilltem Spargel"
+            },
+            "price": 34.99,
+            "image": "/uploads/steak.jpg"
+          }
+        ]
+      },
+      {
+        "id": "beverages",
+        "name": {
+          "en": "Beverages",
+          "tr": "İçecekler",
+          "ru": "Напитки",
+          "de": "Getränke"
+        },
+        "items": [
+          {
+            "id": 5,
+            "name": {
+              "en": "Fresh Orange Juice",
+              "tr": "Taze Portakal Suyu",
+              "ru": "Свежий апельсиновый сок",
+              "de": "Frischer Orangensaft"
+            },
+            "description": {
+              "en": "Freshly squeezed orange juice",
+              "tr": "Taze sıkılmış portakal suyu",
+              "ru": "Свежевыжатый апельсиновый сок",
+              "de": "Frisch gepresster Orangensaft"
+            },
+            "price": 5.99,
+            "image": "/uploads/orange-juice.jpg"
+          },
+          {
+            "id": 6,
+            "name": {
+              "en": "Iced Coffee",
+              "tr": "Buzlu Kahve",
+              "ru": "Холодный кофе",
+              "de": "Eiskaffee"
+            },
+            "description": {
+              "en": "Cold brew coffee with ice and milk",
+              "tr": "Buz ve süt ile soğuk demlenmiş kahve",
+              "ru": "Холодный кофе со льдом и молоком",
+              "de": "Kalt gebrühter Kaffee mit Eis und Milch"
+            },
+            "price": 4.99,
+            "image": "/uploads/iced-coffee.jpg"
+          },
+          {
+            "id": 7,
+            "name": {
+              "en": "Mineral Water",
+              "tr": "Maden Suyu",
+              "ru": "Минеральная вода",
+              "de": "Mineralwasser"
+            },
+            "description": {
+              "en": "Sparkling or still mineral water",
+              "tr": "Gazlı veya gazsız maden suyu",
+              "ru": "Газированная или негазированная минеральная вода",
+              "de": "Sprudelnd oder still Mineralwasser"
+            },
+            "price": 3.99,
+            "image": "/uploads/water.jpg"
+          }
+        ]
+      },
+      {
+        "id": "alcoholic",
+        "name": {
+          "en": "Alcoholic Drinks",
+          "tr": "Alkollü İçecekler",
+          "ru": "Алкогольные напитки",
+          "de": "Alkoholische Getränke"
+        },
+        "items": [
+          {
+            "id": 8,
+            "name": {
+              "en": "Draft Beer",
+              "tr": "Fıçı Bira",
+              "ru": "Разливное пиво",
+              "de": "Fassbier"
+            },
+            "description": {
+              "en": "Local craft beer on tap",
+              "tr": "Yerel craft bira",
+              "ru": "Местное крафтовое пиво",
+              "de": "Lokales Craft-Bier vom Fass"
+            },
+            "price": 6.99,
+            "image": "/uploads/beer.jpg"
+          },
+          {
+            "id": 9,
+            "name": {
+              "en": "House Red Wine",
+              "tr": "Ev Yapımı Kırmızı Şarap",
+              "ru": "Домашнее красное вино",
+              "de": "Hauswein Rot"
+            },
+            "description": {
+              "en": "Selected red wine by the glass",
+              "tr": "Kadeh seçilmiş kırmızı şarap",
+              "ru": "Избранное красное вино по бокалам",
+              "de": "Ausgewählter Rotwein glasweise"
+            },
+            "price": 8.99,
+            "image": "/uploads/red-wine.jpg"
+          },
+          {
+            "id": 10,
+            "name": {
+              "en": "Whiskey",
+              "tr": "Viski",
+              "ru": "Виски",
+              "de": "Whisky"
+            },
+            "description": {
+              "en": "Premium whiskey selection",
+              "tr": "Premium viski seçkisi",
+              "ru": "Премиум виски на выбор",
+              "de": "Premium Whisky-Auswahl"
+            },
+            "price": 12.99,
+            "image": "/uploads/whiskey.jpg"
+          }
+        ]
+      },
+      {
+        "id": "cocktails",
+        "name": {
+          "en": "Cocktails",
+          "tr": "Kokteyller",
+          "ru": "Коктейли",
+          "de": "Cocktails"
+        },
+        "items": [
+          {
+            "id": 11,
+            "name": {
+              "en": "Mojito",
+              "tr": "Mojito",
+              "ru": "Мохито",
+              "de": "Mojito"
+            },
+            "description": {
+              "en": "Classic Cuban cocktail with rum, mint, lime, and soda",
+              "tr": "Rom, nane, limon ve soda ile klasik Küba kokteyli",
+              "ru": "Классический кубинский коктейль с ромом, мятой, лаймом и содовой",
+              "de": "Klassischer kubanischer Cocktail mit Rum, Minze, Limette und Soda"
+            },
+            "price": 10.99,
+            "image": "/uploads/mojito.jpg"
+          },
+          {
+            "id": 12,
+            "name": {
+              "en": "Margarita",
+              "tr": "Margarita",
+              "ru": "Маргарита",
+              "de": "Margarita"
+            },
+            "description": {
+              "en": "Tequila, triple sec, and lime juice with salted rim",
+              "tr": "Tekila, triple sec ve limon suyu tuzlu kenarla",
+              "ru": "Текила, трипл сек и сок лайма с солью на краях",
+              "de": "Tequila, Triple Sec und Limettensaft mit Salzrand"
+            },
+            "price": 11.99,
+            "image": "/uploads/margarita.jpg"
+          },
+          {
+            "id": 13,
+            "name": {
+              "en": "Old Fashioned",
+              "tr": "Old Fashioned",
+              "ru": "Олд Фэшн",
+              "de": "Old Fashioned"
+            },
+            "description": {
+              "en": "Bourbon, bitters, sugar, and orange twist",
+              "tr": "Bourbon, bitter, şeker ve portakal kabuğu",
+              "ru": "Бурбон, биттер, сахар и апельсиновая цедра",
+              "de": "Bourbon, Bitter, Zucker und Orangenzeste"
+            },
+            "price": 13.99,
+            "image": "/uploads/old-fashioned.jpg"
+          },
+          {
+            "id": 14,
+            "name": {
+              "en": "Cosmopolitan",
+              "tr": "Cosmopolitan",
+              "ru": "Космополитен",
+              "de": "Cosmopolitan"
+            },
+            "description": {
+              "en": "Vodka, cranberry juice, triple sec, and lime",
+              "tr": "Votka, kızılcık suyu, triple sec ve limon",
+              "ru": "Водка, клюквенный сок, трипл сек и лайм",
+              "de": "Wodka, Cranberrysaft, Triple Sec und Limette"
+            },
+            "price": 11.99,
+            "image": "/uploads/cosmopolitan.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "pageTitle": {
+      "en": "Contact Us",
+      "tr": "İletişim",
+      "ru": "Свяжитесь с нами",
+      "de": "Kontaktieren Sie uns"
+    },
+    "pageSubtitle": {
+      "en": "We'd love to hear from you. Get in touch with us!",
+      "tr": "Sizden haber almak isteriz. Bizimle iletişime geçin!",
+      "ru": "Мы будем рады услышать от вас. Свяжитесь с нами!",
+      "de": "Wir würden gerne von Ihnen hören. Kontaktieren Sie uns!"
+    },
+    "info": {
+      "address": {
+        "label": {
+          "en": "Address",
+          "tr": "Adres",
+          "ru": "Адрес",
+          "de": "Adresse"
+        },
+        "value": {
+          "en": "123 Main Street, Downtown, City, Country",
+          "tr": "Ana Cadde 123, Şehir Merkezi, Şehir, Ülke",
+          "ru": "Главная улица 123, Центр города, Город, Страна",
+          "de": "Hauptstraße 123, Innenstadt, Stadt, Land"
+        }
+      },
+      "phone": {
+        "label": {
+          "en": "Phone",
+          "tr": "Telefon",
+          "ru": "Телефон",
+          "de": "Telefon"
+        },
+        "value": "+1 (555) 123-4567"
+      },
+      "email": {
+        "label": {
+          "en": "Email",
+          "tr": "E-posta",
+          "ru": "Электронная почта",
+          "de": "E-Mail"
+        },
+        "value": "info@goldenbar.com"
+      },
+      "hours": {
+        "label": {
+          "en": "Opening Hours",
+          "tr": "Açılış Saatleri",
+          "ru": "Часы работы",
+          "de": "Öffnungszeiten"
+        },
+        "value": {
+          "en": "Mon-Thu: 11:00 AM - 11:00 PM\nFri-Sat: 11:00 AM - 2:00 AM\nSunday: 10:00 AM - 10:00 PM",
+          "tr": "Pzt-Prş: 11:00 - 23:00\nCuma-Cmt: 11:00 - 02:00\nPazar: 10:00 - 22:00",
+          "ru": "Пн-Чт: 11:00 - 23:00\nПт-Сб: 11:00 - 02:00\nВоскресенье: 10:00 - 22:00",
+          "de": "Mo-Do: 11:00 - 23:00\nFr-Sa: 11:00 - 02:00\nSonntag: 10:00 - 22:00"
+        }
+      }
+    },
+    "form": {
+      "nameLabel": {
+        "en": "Your Name",
+        "tr": "Adınız",
+        "ru": "Ваше имя",
+        "de": "Ihr Name"
+      },
+      "emailLabel": {
+        "en": "Your Email",
+        "tr": "E-posta Adresiniz",
+        "ru": "Ваш email",
+        "de": "Ihre E-Mail"
+      },
+      "phoneLabel": {
+        "en": "Phone Number",
+        "tr": "Telefon Numarası",
+        "ru": "Номер телефона",
+        "de": "Telefonnummer"
+      },
+      "messageLabel": {
+        "en": "Message",
+        "tr": "Mesajınız",
+        "ru": "Сообщение",
+        "de": "Nachricht"
+      },
+      "submitButton": {
+        "en": "Send Message",
+        "tr": "Mesaj Gönder",
+        "ru": "Отправить сообщение",
+        "de": "Nachricht senden"
+      },
+      "successMessage": {
+        "en": "Thank you for your message! We'll get back to you soon.",
+        "tr": "Mesajınız için teşekkürler! En kısa sürede size geri döneceğiz.",
+        "ru": "Спасибо за ваше сообщение! Мы скоро свяжемся с вами.",
+        "de": "Vielen Dank für Ihre Nachricht! Wir werden uns bald bei Ihnen melden."
+      }
+    },
+    "socialMedia": [
+      { "platform": "facebook", "url": "https://facebook.com/goldenbar", "icon": "Facebook" },
+      { "platform": "instagram", "url": "https://instagram.com/goldenbar", "icon": "Instagram" },
+      { "platform": "twitter", "url": "https://twitter.com/goldenbar", "icon": "Twitter" }
+    ]
+  },
+  "footer": {
+    "copyright": {
+      "en": "© 2025 Golden Bar & Restaurant. All rights reserved.",
+      "tr": "© 2025 Altın Bar & Restoran. Tüm hakları saklıdır.",
+      "ru": "© 2025 Золотой Бар и Ресторан. Все права защищены.",
+      "de": "© 2025 Goldene Bar & Restaurant. Alle Rechte vorbehalten."
+    },
+    "quickLinks": {
+      "title": {
+        "en": "Quick Links",
+        "tr": "Hızlı Bağlantılar",
+        "ru": "Быстрые ссылки",
+        "de": "Schnellzugriff"
+      }
+    }
+  }
+}
+
